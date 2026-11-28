@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9f8ef"><title>MobiPark | Smart Parking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">M</span><span>MobiPark<small>SMART PARKING</small></span></a>
+    <nav><a class="active" href="index.html">Home</a><a href="booking.html">Book a slot</a><a href="account.html">My account</a><a class="nav-cta" href="login.html">Login / Sign up</a></nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div><p class="eyebrow">PARK SMARTER. ARRIVE CALMER.</p><h1>Your parking spot,<br><span>without the guesswork.</span></h1>
+      <p class="hero-copy">Live visibility for a simpler parking experience. Check the two monitored bays before you arrive.</p>
+      <div class="hero-actions"><a class="button primary" href="booking.html">Request a booking</a><a class="button soft" href="#live-slots">View live slots</a></div></div>
+      <div class="hero-art"><div class="art-circle"></div><div class="parking-sign">P<span>●</span></div><div class="art-caption">LIVE PARKING<br><b>MADE SIMPLE</b></div></div>
+    </section>
+    <section id="live-slots" class="section">
+      <div class="section-heading"><div><p class="eyebrow">LIVE FROM YOUR ESP32</p><h2>Parking availability</h2></div><span class="live-pill"><i></i> Live updates</span></div>
+      <div id="slotGrid" class="slot-grid"><div class="empty-state">Connecting to parking sensors…</div></div>
+      <div class="legend"><span><i class="dot green"></i> Empty</span><span><i class="dot red"></i> Occupied</span><span><i class="dot gray"></i> Unknown</span></div>
+      <p id="connectionMessage" class="muted small">Waiting for Firebase…</p>
+    </section>
+    <section class="info-strip"><div><b>01</b><span>Check live availability</span></div><div><b>02</b><span>Sign in securely</span></div><div><b>03</b><span>Send a booking request</span></div></section>
+  </main>
+  <footer>© 2026 MobiPark · IoT Smart Parking Prototype</footer>
+  <script type="module" src="js/home.js"></script>
+</body></html>

@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Login | MobiPark</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MobiPark<small>SMART PARKING</small></span></a><nav><a href="index.html">Home</a><a href="booking.html">Book a slot</a></nav></header>
+<main class="auth-wrap"><section class="auth-aside"><p class="eyebrow">WELCOME TO A BETTER PARKING DAY</p><h1>Good to see<br>you <span>again.</span></h1><p>Sign in to manage your parking requests, or create an account to get started.</p><div class="bubble b1"></div><div class="bubble b2"></div></section>
+<section class="panel auth-panel"><div class="tabs"><button id="showLogin" class="tab active" type="button">Sign in</button><button id="showRegister" class="tab" type="button">Create account</button></div>
+<h2 id="formTitle">Welcome back</h2><p class="muted">Use your email address and password.</p>
+<form id="authForm"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+<label for="password">Password</label><input id="password" type="password" autocomplete="current-password" minlength="6" placeholder="At least 6 characters" required>
+<button id="submitAuth" class="button primary full" type="submit">Sign in</button></form>
+<p id="authMessage" class="message" role="status"></p><p class="small muted">By continuing, you agree to use MobiPark responsibly.</p></section></main>
+<footer>© 2026 MobiPark</footer><script type="module" src="js/auth.js"></script></body></html>

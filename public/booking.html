@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Booking request | MobiPark</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MobiPark<small>SMART PARKING</small></span></a><nav><a href="index.html">Home</a><a class="active" href="booking.html">Book a slot</a><a href="account.html">My account</a></nav></header>
+<main class="container narrow"><div class="page-intro"><p class="eyebrow">PLAN AHEAD</p><h1>Send a booking <span>request.</span></h1><p class="muted">Choose a bay and enter your vehicle details. This prototype records a request; it does not guarantee an exclusive reservation.</p></div>
+<section class="panel"><div id="signedInAs" class="signed-in"></div>
+<form id="bookingForm" class="form-grid">
+<div class="field full"><label for="slot">Preferred parking slot</label><select id="slot" required><option value="">Loading slots…</option></select></div>
+<div class="field"><label for="bookingTime">Arrival date & time</label><input id="bookingTime" type="datetime-local" required></div>
+<div class="field"><label for="personName">Your name</label><input id="personName" type="text" required maxlength="80" placeholder="Full name"></div>
+<div class="field"><label for="carNumber">Vehicle registration</label><input id="carNumber" type="text" required maxlength="20" placeholder="e.g. KL-01-AB-1234"></div>
+<div class="field"><label for="carModel">Vehicle model</label><input id="carModel" type="text" maxlength="60" placeholder="e.g. Swift"></div>
+<div class="field"><label for="carColor">Vehicle colour</label><input id="carColor" type="text" maxlength="40" placeholder="e.g. White"></div>
+<div class="field"><label for="phoneNumber">Contact number</label><input id="phoneNumber" type="tel" required maxlength="20" placeholder="Phone number"></div>
+<div class="field full"><button id="bookButton" class="button primary full" type="submit">Send booking request</button></div></form>
+<p id="bookingMessage" class="message" role="status"></p></section></main>
+<footer>© 2026 MobiPark</footer><script type="module" src="js/booking.js"></script></body></html>
